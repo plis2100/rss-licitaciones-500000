@@ -1,5 +1,33 @@
 [
   {
+    "id": "d689c34b5b86af689baa7eafb51b1525af65dc997fda41eeb48a01026f420ad8",
+    "detectada": "2026-11-29T04:02:08.011067+01:00",
+    "titulo": "ADJUDICADA ESPAÑA | Fecha de adjudicación no publicada | CONSTRUCCIONES Y REPARACIONES MONTEGUI, S.L. (B48651616) | 3.832.324,84 € | Obras para la mejora de las unidades destinadas a pacientes con enfermedades raras y ELA en el Pabellón Ampuero (Hospital Universitario Basurto)",
+    "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/exposakisap2026001339/es_doc/index.html",
+    "descripcion": "<p><strong>Estado:</strong> ADJUDICADA ESPAÑA</p><p><strong>Fecha de adjudicación:</strong> Fecha de adjudicación no publicada</p><p><strong>Adjudicatario:</strong> CONSTRUCCIONES Y REPARACIONES MONTEGUI, S.L. (B48651616)</p><p><strong>Importe adjudicado:</strong> 3.832.324,84 €</p><p><strong>Objeto:</strong> Obras para la mejora de las unidades destinadas a pacientes con enfermedades raras y ELA en el Pabellón Ampuero (Hospital Universitario Basurto)</p><p><strong>Expediente:</strong> 2026/01339</p><p><strong>Órgano de contratación:</strong> OSAKIDETZA - Servicio Vasco de Salud -Director General</p><p><a href=\"https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/exposakisap2026001339/es_doc/index.html\">Abrir adjudicación oficial</a></p>",
+    "fecha_adjudicacion": null,
+    "fecha_publicacion": "2026-11-28T09:11:47.073000+01:00",
+    "expediente": "2026/01339",
+    "adjudicatario": "CONSTRUCCIONES Y REPARACIONES MONTEGUI, S.L. (B48651616)",
+    "importe": 3832324.84,
+    "objeto": "Obras para la mejora de las unidades destinadas a pacientes con enfermedades raras y ELA en el Pabellón Ampuero (Hospital Universitario Basurto)",
+    "clave": "d689c34b5b86af689baa7eafb51b1525af65dc997fda41eeb48a01026f420ad8"
+  },
+  {
+    "id": "c53205800b525a03021f85964323ab040d3b2ebec4ee2dac6dd5b7bf4013f75e",
+    "detectada": "2026-11-29T04:02:08.011067+01:00",
+    "titulo": "ADJUDICADA ESPAÑA | Fecha de adjudicación no publicada | ABBVIE SPAIN, S.L. (B86418787) | 3.296.344,40 € | Suministro de Risankizumab (DOE)",
+    "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/exposakisap2024002694/es_doc/index.html",
+    "descripcion": "<p><strong>Estado:</strong> ADJUDICADA ESPAÑA</p><p><strong>Fecha de adjudicación:</strong> Fecha de adjudicación no publicada</p><p><strong>Adjudicatario:</strong> ABBVIE SPAIN, S.L. (B86418787)</p><p><strong>Importe adjudicado:</strong> 3.296.344,40 €</p><p><strong>Objeto:</strong> Suministro de Risankizumab (DOE)</p><p><strong>Expediente:</strong> 2024/02694</p><p><strong>Órgano de contratación:</strong> OSAKIDETZA - Servicio Vasco de Salud -Director General</p><p><a href=\"https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/exposakisap2024002694/es_doc/index.html\">Abrir adjudicación oficial</a></p>",
+    "fecha_adjudicacion": null,
+    "fecha_publicacion": "2026-11-28T09:11:46.034000+01:00",
+    "expediente": "2024/02694",
+    "adjudicatario": "ABBVIE SPAIN, S.L. (B86418787)",
+    "importe": 3296344.4,
+    "objeto": "Suministro de Risankizumab (DOE)",
+    "clave": "c53205800b525a03021f85964323ab040d3b2ebec4ee2dac6dd5b7bf4013f75e"
+  },
+  {
     "id": "bf9d3c24f9462823c80cdb4853180b0db1e81bdea5fd447090af44e9131b368c",
     "detectada": "2026-11-28T22:46:43.885816+01:00",
     "titulo": "ADJUDICADA ESPAÑA | 29/10/2026 | ISABA PROJECTS, S.A. (A46371993) | 717.760,18 € | Suministro y obras Remodelación y Mejora Dotaciones de Juego Infantil en el Parque de la Batería T. M. de Torremolinos\" - PAEM 2025 - 4ª FASE (2 lotes) (lote 2)",
