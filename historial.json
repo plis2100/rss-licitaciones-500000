@@ -1,5 +1,33 @@
 [
   {
+    "id": "72f93a3c9b6a1c4d6683819d013de68a77502a8ac8749ae96799b7e9abaca964",
+    "detectada": "2026-12-20T05:53:32.585315+01:00",
+    "titulo": "ADJUDICADA ESPAÑA | Fecha de adjudicación no publicada | DEYPLAD PROYECTOS Y CONTRATAS SOCIEDAD LIMITADA LABORAL (B23706849) | 3.025.626,26 € | terminación de las obras fase i de la remodel. integral del p.d. la garza",
+    "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=981383",
+    "descripcion": "<p><strong>Estado:</strong> ADJUDICADA ESPAÑA</p><p><strong>Fecha de adjudicación:</strong> Fecha de adjudicación no publicada</p><p><strong>Adjudicatario:</strong> DEYPLAD PROYECTOS Y CONTRATAS SOCIEDAD LIMITADA LABORAL (B23706849)</p><p><strong>Importe adjudicado:</strong> 3.025.626,26 €</p><p><strong>Objeto:</strong> terminación de las obras fase i de la remodel. integral del p.d. la garza</p><p><strong>Expediente:</strong> CONTR 2026 0000086582</p><p><strong>Órgano de contratación:</strong> Consejería de Cultura y Deporte. Secretaría General Técnica (En Transición)</p><p><a href=\"https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=981383\">Abrir adjudicación oficial</a></p>",
+    "fecha_adjudicacion": null,
+    "fecha_publicacion": "2026-12-19T18:41:08.649000+01:00",
+    "expediente": "CONTR 2026 0000086582",
+    "adjudicatario": "DEYPLAD PROYECTOS Y CONTRATAS SOCIEDAD LIMITADA LABORAL (B23706849)",
+    "importe": 3025626.26,
+    "objeto": "terminación de las obras fase i de la remodel. integral del p.d. la garza",
+    "clave": "72f93a3c9b6a1c4d6683819d013de68a77502a8ac8749ae96799b7e9abaca964"
+  },
+  {
+    "id": "6c64e1098afdc02ecab793ac2aff56f4f1f9ed6397e6039ce7a4a28ac56bc258",
+    "detectada": "2026-12-20T05:53:32.585315+01:00",
+    "titulo": "ADJUDICADA ESPAÑA | Fecha de adjudicación no publicada | MEDTRONIC IBÉRICA, S.A. (A28389484) | 570.000,00 € | Suministro de materiales para el servicio de electrofisiología y arritmias con cesión de equipamiento para la OSI BilbaoBasurto (lote 673213)",
+    "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/exposakisap2024002208/es_doc/index.html",
+    "descripcion": "<p><strong>Estado:</strong> ADJUDICADA ESPAÑA</p><p><strong>Fecha de adjudicación:</strong> Fecha de adjudicación no publicada</p><p><strong>Adjudicatario:</strong> MEDTRONIC IBÉRICA, S.A. (A28389484)</p><p><strong>Importe adjudicado:</strong> 570.000,00 €</p><p><strong>Objeto:</strong> Suministro de materiales para el servicio de electrofisiología y arritmias con cesión de equipamiento para la OSI BilbaoBasurto (lote 673213)</p><p><strong>Expediente:</strong> 2024/02208</p><p><strong>Órgano de contratación:</strong> OSAKIDETZA - Servicio Vasco de Salud -Director Gerente</p><p><a href=\"https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/exposakisap2024002208/es_doc/index.html\">Abrir adjudicación oficial</a></p>",
+    "fecha_adjudicacion": null,
+    "fecha_publicacion": "2026-12-19T11:11:00.911000+01:00",
+    "expediente": "2024/02208",
+    "adjudicatario": "MEDTRONIC IBÉRICA, S.A. (A28389484)",
+    "importe": 570000.0,
+    "objeto": "Suministro de materiales para el servicio de electrofisiología y arritmias con cesión de equipamiento para la OSI BilbaoBasurto",
+    "clave": "6c64e1098afdc02ecab793ac2aff56f4f1f9ed6397e6039ce7a4a28ac56bc258"
+  },
+  {
     "id": "77af7b6c2c721a5d848ca7b5c02f6166af44cc29e53361ce0b2d999072668fcb",
     "detectada": "2026-12-19T06:03:20.301047+01:00",
     "titulo": "ADJUDICADA ESPAÑA | Fecha de adjudicación no publicada | Philips Ibérica SAU (A28017143) | 1.322.165,00 € | Actualització tecnològica de l'equip de ressonància magnètica (RM) de 1,5T Philips dStream (núm. de sèrie 5479) de la unitat de ressonància magnètica (RM) de l'IDI Girona – Hospital Universitari Doctor Josep Trueta, amb execució en règim de clau en mà de les obres d'adequació necessàries, i la garantia i el servei tècnic associats",
